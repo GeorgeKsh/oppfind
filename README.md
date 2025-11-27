@@ -1,99 +1,113 @@
-# oppfind
-opportunity finder
-🚀 Opportunity Finder
+# OppGenie 🧞‍♂️
 
-Opportunity Finder is a modern web application built with React + TypeScript that helps users discover and manage opportunities based on their interests, skillsets, and preferences. It provides features such as user authentication, real-time updates, chatbot support, and customizable settings. The platform can be used by students, professionals, or entrepreneurs to find growth opportunities.
+A smart, Gen Z-themed opportunity-finder chatbot that helps users discover volunteering, internships, events, and social impact roles.
 
-📂 Project Structure
+## Features ✨
+
+- 🤖 AI-Powered chatbot using Hugging Face's Mistral-7B-Instruct model
+- 🎨 Modern, Gen Z-inspired UI with Tailwind CSS
+- 🔐 Firebase Authentication and Firestore database
+- 📱 Fully responsive design
+- 🌙 Beautiful animations with Framer Motion
+- 📊 Admin panel with analytics
+- 🏷️ Trending opportunities and tags
+
+## Tech Stack 🛠️
+
+- React.js (Vite)
+- TypeScript
+- Tailwind CSS
+- Firebase (Auth + Firestore)
+- Hugging Face Inference API
+- React Router DOM
+- Framer Motion
+- Heroicons
+
+## Getting Started 🚀
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/oppgenie.git
+   cd oppgenie
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up Firebase:
+   - Go to [Firebase Console](https://console.firebase.google.com/)
+   - Create a new project named "OppGenie"
+   - Enable Authentication (Email/Password)
+   - Enable Firestore Database
+   - Get your Firebase config keys
+
+4. Set up Hugging Face:
+   - Go to [Hugging Face](https://huggingface.co)
+   - Sign up and create an account
+   - Visit your [tokens page](https://huggingface.co/settings/tokens)
+   - Create a new read-only access token
+
+5. Configure environment variables:
+   - Copy `.env.example` to `.env`
+   - Fill in your Firebase and Hugging Face credentials
+   - Set your admin email
+
+6. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Project Structure 📁
+
+```
 src/
-│
-├── contexts/               # Global state providers
-├── hooks/                  # Custom React hooks
-├── pages/                  # Main app screens
-│   ├── About.tsx
-│   ├── AdminPanel.tsx
-│   ├── CategoryOpportunities.tsx
-│   ├── Chatbot.tsx
+├── api/
+│   └── huggingface.ts
+├── components/
+│   └── Layout.tsx
+├── pages/
 │   ├── Home.tsx
-│   ├── Login.tsx
+│   ├── Chatbot.tsx
+│   ├── Trending.tsx
 │   ├── New.tsx
-│   ├── OpportunityDetail.tsx
-│   ├── Register.tsx
-│   ├── Settings.tsx
-│   └── Trending.tsx
-│
-├── providers/              # Context providers
-├── routes/                 # React Router configurations
-├── utils/                  # Helper functions/utilities
-│
-├── App.tsx                 # Root component
-├── main.tsx                # Entry point
-├── firebase.ts             # Firebase configuration
-├── env.d.ts                # Environment variable types
-├── index.css               # Global styles
-└── .env                    # Environment variables
+│   └── AdminPanel.tsx
+├── routes/
+│   └── index.tsx
+├── firebase.ts
+└── env.d.ts
+```
 
-🔑 Key Features
+## Deployment 🌐
 
-✔ User Authentication (Login/Register)
-✔ Admin Panel to manage opportunities
-✔ Opportunity Listing & Categorization
-✔ Detailed Opportunity View
-✔ Interactive Chatbot Support
-✔ Trending Section for popular opportunities
-✔ Settings & User Customization
-✔ Firebase Integration for backend services
-✔ Responsive & Scalable UI
+1. Build the project:
+   ```bash
+   npm run build
+   ```
 
-🛠️ Tech Stack
-Technology	Usage
-React + TS	Front-end Framework
-Firebase	Authentication / Database
-React Router	Page navigation
-Custom Hooks & Context API	State management
-CSS	Styling
-Vite (if used)	Fast project bundling
-⚙ Setup Instructions
+2. Deploy to your preferred platform:
+   - [Vercel](https://vercel.com)
+   - [Netlify](https://netlify.com)
+   - [Firebase Hosting](https://firebase.google.com/docs/hosting)
 
-1️⃣ Clone the repository
+Make sure to set up your environment variables on your hosting platform.
 
-git clone <your-repository-url>
-cd opportunity-finder
+## Contributing 🤝
 
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-2️⃣ Install dependencies
+## License 📝
 
-npm install
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+## Acknowledgments 🙏
 
-3️⃣ Create .env file and configure Firebase credentials
-
-VITE_API_KEY=your_api_key
-VITE_AUTH_DOMAIN=your_auth_domain
-VITE_PROJECT_ID=your_project_id
-VITE_STORAGE_BUCKET=your_storage_bucket
-VITE_MESSAGING_SENDER_ID=your_sender_id
-VITE_APP_ID=your_app_id
-
-
-4️⃣ Run the app
-
-npm run dev
-
-📌 Future Improvements
-
-🔹 AI-powered opportunity matching
-🔹 Resume/CV analysis
-🔹 Real-time notifications
-🔹 Integration with LinkedIn/Job Portals
-🔹 Mobile app version
-
-🧑‍💻 Developed By
-
-Ankit Kumar
-Opportunity Finder – Empowering growth through discovery.
-
-📬 Contact / Support
-
-For queries, feedback, or improvement suggestions:
-📧 Email or connect via your preferred channel.
+- [Tailwind CSS](https://tailwindcss.com)
+- [Hugging Face](https://huggingface.co)
+- [Firebase](https://firebase.google.com)
+- [Heroicons](https://heroicons.com) 
